@@ -169,7 +169,8 @@ function footer(c) {
 }
 
 const skillicons = (ids) => {
-  const u = (theme) => `https://skillicons.dev/icons?i=${ids.join(",")}&amp;theme=${theme}&amp;perline=8`;
+  // %2C, not ",": srcset splits on commas, so a raw comma cuts the dark-mode URL after the first icon
+  const u = (theme) => `https://skillicons.dev/icons?i=${ids.join("%2C")}&amp;theme=${theme}&amp;perline=8`;
   return `<picture><source media="(prefers-color-scheme: dark)" srcset="${u("dark")}"><img src="${u("light")}" alt="Tech stack: ${esc(ids.join(", "))}"></picture>`;
 };
 

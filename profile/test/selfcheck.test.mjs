@@ -41,6 +41,7 @@ test("render: safe, self-contained tiles and a README that only points at real f
   }
   assert.match(Object.values(files).join(""), /&lt;script&gt;alert\(1\)&lt;\/script&gt; &amp; &quot;q&quot;/);
   for (const [, f] of readme.matchAll(/profile\/dist\/cards\/([\w-]+\.svg)/g)) assert.ok(files[f], `README links missing ${f}`);
+  for (const [, url] of readme.matchAll(/srcset="([^"]*)"/g)) assert.ok(!url.includes(","), `srcset splits on commas: ${url}`);
   assert.ok(readme.includes(waka), "WakaTime block must survive regeneration");
   assert.ok(readme.includes("h-waka"), "WakaTime header shows once the block has content");
   assert.ok(!render(stats, profile, "<!--START_SECTION:waka-->\n<!--END_SECTION:waka-->").readme.includes("h-waka"));
