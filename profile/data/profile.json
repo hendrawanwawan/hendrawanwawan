@@ -1,0 +1,68 @@
+{
+  "login": "hendrawanwawan",
+  "name": "Hendrawan",
+  "greeting": "Halo, saya",
+  "role": "Fullstack Web Developer",
+  "tagline": "Laravel, Next.js, dan Flutter: dari landing page UMKM sampai sistem kasir yang dipakai klien setiap hari.",
+  "chips": ["Makassar, Indonesia", "Universitas Muslim Indonesia"],
+  "status": "Terbuka untuk proyek",
+  "website": "https://porto-hendrawan.netlify.app",
+  "exclude": ["hendrawanwawan"],
+  "projects": [
+    {
+      "title": "BJ Lumière Laundry",
+      "type": "Sistem Kasir Laundry",
+      "desc": "Kasir tablet Android, web admin, nota Bluetooth, QRIS, dan status cucian via QR untuk laundry di Makassar.",
+      "stack": ["Laravel 12", "Filament", "Flutter", "PostgreSQL"],
+      "href": "https://149-41-202-183.sslip.io",
+      "real": true
+    },
+    {
+      "title": "SIMBA Inventaris",
+      "type": "Sistem Informasi",
+      "desc": "Dashboard KPI, grafik stok 14 hari, CRUD barang dengan validasi stok, dan laporan bulanan CSV.",
+      "stack": ["Next.js 16", "TypeScript", "SVG chart"],
+      "href": "https://porto-hendrawan.netlify.app/sistem/"
+    },
+    {
+      "title": "Glowé Skincare",
+      "type": "Toko Online",
+      "desc": "Keranjang, ongkir per kota dan berat, kode promo, QRIS / VA / COD, sampai halaman invoice.",
+      "stack": ["Next.js 16", "React 19", "Tailwind 4"],
+      "href": "https://porto-hendrawan.netlify.app/toko/"
+    },
+    {
+      "title": "Kalkulator Harga Website",
+      "type": "Web App",
+      "desc": "Hitung penawaran website dari data harga hosting dan domain asli, bisa dibagikan lewat link atau PDF.",
+      "stack": ["Next.js 16", "TypeScript", "node:test"],
+      "href": "https://kalkulator-harga-web-hendrawan.netlify.app"
+    },
+    {
+      "title": "SMA Nusantara",
+      "type": "Website Sekolah",
+      "desc": "Berita, agenda, dan info PPDB, lengkap dengan panel admin untuk menulis konten sendiri.",
+      "stack": ["Next.js 16", "React 19", "Tailwind 4"],
+      "href": "https://porto-hendrawan.netlify.app/sekolah/"
+    },
+    {
+      "title": "Hotel Seruni",
+      "type": "Website Hotel",
+      "desc": "Cek ketersediaan, kartu kamar, galeri lightbox, dan booking dengan estimasi biaya ke WhatsApp.",
+      "stack": ["Next.js 16", "Tailwind 4", "Motion"],
+      "href": "https://hotel-seruni-demo-hendrawan.netlify.app"
+    }
+  ],
+  "stack": ["laravel", "php", "mysql", "postgres", "nextjs", "react", "ts", "js", "tailwind", "flutter", "dart", "py", "git", "github", "netlify", "vscode"],
+  "socials": [
+    { "label": "GitHub", "handle": "@hendrawanwawan", "href": "https://github.com/hendrawanwawan" },
+    { "label": "Portofolio", "handle": "porto-hendrawan.netlify.app", "href": "https://porto-hendrawan.netlify.app" },
+    { "label": "WhatsApp", "handle": "+62 822-5819-8784", "href": "https://wa.me/6282258198784" }
+  ],
+  "cta": {
+    "title": "Butuh website atau sistem untuk usahamu?",
+    "text": "Ceritakan kebutuhanmu, nanti saya bantu hitung biaya dan waktunya.",
+    "button": "Chat WhatsApp",
+    "href": "https://wa.me/6282258198784?text=Halo%20Hendrawan%2C%20saya%20lihat%20profil%20GitHub%20kamu%20dan%20mau%20tanya%20soal%20website."
+  }
+}

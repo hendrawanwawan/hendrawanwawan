@@ -1,0 +1,10 @@
+{
+  "name": "profile-readme",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node src/index.mjs",
+    "test": "node --test \"test/*.test.mjs\""
+  }
+}
